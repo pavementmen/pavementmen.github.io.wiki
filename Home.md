@@ -1,3 +1,5 @@
-Welcome to the Pavement Maintenance Services wiki!
+# Welcome to the Pavement Maintenance Services wiki!
 
-*  📬 [Send Email Guide](https://github.com/rizumu/rizumu.github.io/wiki/Send-Email-with-Custom-Domain-Setup-Guide)
+##  📬 Send Email Setup Guides
+* [With Gmail](https://forwardemail.net/en/guides/send-mail-as-gmail-custom-domain)
+* [With SMTP](https://forwardemail.net/en/guides/send-email-with-custom-domain-smtp)
